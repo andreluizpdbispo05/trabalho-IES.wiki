@@ -1,0 +1,1 @@
+[PDF DA ENTRGA](https://github.com/andreluizpdbispo05/trabalho-IES/blob/adf706bd01b90efcb15882d8c92e4f85bce56529/Especificacao_Requisitos_Biblioteca_Digital.pdf)
